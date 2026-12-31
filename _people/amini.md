@@ -2,6 +2,7 @@
 name: Erfan Amini
 position: PhD (2021–2025)
 group: alumni
+order: 3
 image: /images/people/amini.jpg
 ---
 
