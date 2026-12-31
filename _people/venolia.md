@@ -2,6 +2,7 @@
 name: Maria Venolia
 position: Master's and PhD (2020–2025)
 group: alumni
+order: 2
 image: /images/people/venolia.jpg
 ---
 
