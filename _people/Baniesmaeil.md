@@ -2,6 +2,7 @@
 name: Mehrdad Baniesmaeil
 position: PhD Student
 group: current
+order: 3
 image: /images/people/Baniesmaeil.jpg
 ---
 
