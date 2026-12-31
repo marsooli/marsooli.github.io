@@ -2,6 +2,7 @@
 name: Xiaotong Feng
 position: PhD Student
 group: current
+order: 1
 image: /images/people/feng.JPG
 ---
 
