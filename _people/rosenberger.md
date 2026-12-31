@@ -2,6 +2,7 @@
 name: Daniel Rosenberger
 position: MS (2020–2022)
 group: alumni
+order: 6
 image: /images/people/member.jpg
 ---
 
