@@ -2,6 +2,7 @@
 name: Mohammad Jamous
 position: PhD (2019–2023)
 group: alumni
+order: 4
 image: /images/people/jamous.jpg
 ---
 
