@@ -1,8 +1,10 @@
 ---
 name: Maria Venolia
-position: PhD Candidate
-group: current
+position: Master's and PhD (2020–2025)
+group: alumni
 image: /images/people/venolia.jpg
 ---
 
-Maria's research focuses on wind-generated wave climate change and variability. Her research advances the understanding of wave climate from a wave spectra perspective using buoy observations and coupled SCHISM+WWM modeling.
+First Career Placement: Coastal Engineer at Rogan Associates S.A.
+
+Maria's research focused on wind-generated wave climate change and variability, with a particular focus on understanding wave climate from a wave-spectra perspective using buoy observations and coupled SCHISM+WWM modeling.
