@@ -61,7 +61,7 @@ author_profile: true
 
 <h2>Current Graduate Students</h2>
 <div class="people-grid">
-  {% assign current_people = site.people | where: "group", "current" %}
+  {% assign current_people = site.people | where: "group", "current" | sort: "order", "last" %}
   {% for person in current_people %}
     <div class="person-card">
       <img src="{{ person.image | relative_url }}" alt="{{ person.name }}">
@@ -74,7 +74,7 @@ author_profile: true
 
 <h2>Former Graduate Students</h2>
 <div class="people-grid">
-  {% assign alumni_people = site.people | where: "group", "alumni" %}
+  {% assign alumni_people = site.people | where: "group", "alumni" | sort: "order", "last" %}
   {% for person in alumni_people %}
     <div class="person-card">
       <img src="{{ person.image | relative_url }}" alt="{{ person.name }}">
