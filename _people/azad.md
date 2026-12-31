@@ -2,6 +2,7 @@
 name: Alauddin Al Azad
 position: PhD (2021–2026)
 group: alumni
+order: 1
 image: /images/people/azad.jpg
 ---
 
