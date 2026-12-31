@@ -2,6 +2,7 @@
 name: Yifan Wang
 position: PhD (2019–2022)
 group: alumni
+order: 5
 image: /images/people/wang.jpg
 ---
 
